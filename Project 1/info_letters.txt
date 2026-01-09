@@ -1,0 +1,45 @@
+A
+onpix (pixels on the letter) is higher (~4.7) than B and E.
+
+y-bar (vertical position of pixels) is moderate (~7.1).
+
+y-ege (vertical edge count) is higher (~6.6).
+👉 Suggests A has more vertical strokes and filled pixels.
+
+B
+onpix is lowest (~2.7).
+
+xy2br is highest (~11.9), meaning strong variation in shape curvature.
+
+x-ege is lowest (~1.9), fewer horizontal edge transitions.
+👉 Suggests B has fewer filled pixels but more curved structure (loops of B).
+
+C
+onpix is fairly high (~3.9).
+
+x-ege is higher (~3.4), more horizontal edges than B/E.
+
+y-ege is low (~3.9).
+👉 Suggests C has more horizontal strokes but not many vertical transitions (open curve shape).
+
+D 
+x2bar (spread along x) is lowest (~4.1).
+
+y2bar is highest (~7.6).
+
+y-ege is moderately high (~6.0).
+👉 Suggests D is narrower (low x spread), but tall with vertical edges.
+
+E 
+y-bar is very high (~10.5) compared to all others.
+
+onpix is low (~3.1).
+
+x-ege is lowest (~1.7).
+
+y-ege is also very low (~3.3).
+👉 Suggests E is aligned higher up, with fewer edge transitions (flat strokes, not much curvature).
+
+F 
+not shown in the table snippet you provided, but should be in the dataset:
+Likely similar to E, but with fewer horizontal strokes (since F lacks the bottom bar).s
